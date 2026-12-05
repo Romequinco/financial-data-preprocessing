@@ -28,7 +28,7 @@ Mateo Santos García · Óscar Romero Quincoces
 > Se transforman 1,58 millones de velas de 1 minuto de BTC/USDT en **128.613 dollar bars**, se busca el menor grado de
 > **diferenciación fraccional** que hace la serie estacionaria sin borrar su memoria, se **limpia la covarianza** de
 > 10 criptomonedas con teoría de matrices aleatorias, se **etiquetan** los eventos con triple barrera y se diseñan
-> particiones de **validación cruzada con purga y embargo**. Cada técnica vale un 20 % de la nota.
+> particiones de **validación cruzada con purga y embargo**.
 
 ## Resultados
 
